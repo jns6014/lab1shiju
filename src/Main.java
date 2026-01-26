@@ -1,4 +1,12 @@
-
+/**
+ * Project: Lab 1 - Motorcycle
+ * Purpose Details: Program entry point
+ * Course: IST 242
+ * Author: Joseph Shiju
+ * Date Developed: 01/22/2026
+ * Last Date Changed: 01/25/2026
+ * Revision: 1
+ */
 public class Main {
     public static void main(String[] args) {
         Frame f1 = new Frame(Material.STEEL);
