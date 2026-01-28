@@ -8,7 +8,6 @@
  * Revision: 1
  */
 public class Main {
-
     public static void main(String[] args) {
         Frame f1 = new Frame(Material.STEEL);
         Wheel w1 = new Wheel(17);
